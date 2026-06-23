@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>WpfOpenGL</RootNamespace>
+    <AssemblyName>WpfOpenGL</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The official OpenTK control that presents an OpenGL context inside a WPF visual tree —
+         the modern replacement for hosting a WinForms GLControl in a WindowsFormsHost. -->
+    <PackageReference Include="OpenTK.GLWpfControl" Version="4.3.3" />
+    <!-- For the Bitmap + LockBits texture-loading technique the original demos used. -->
+    <PackageReference Include="System.Drawing.Common" Version="8.0.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Assets\**">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

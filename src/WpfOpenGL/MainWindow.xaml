@@ -1,0 +1,16 @@
+<Window x:Class="WpfOpenGL.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:glWpf="clr-namespace:OpenTK.Wpf;assembly=GLWpfControl"
+        Title="OpenGL in WPF" Height="560" Width="640" Background="#111418">
+    <DockPanel>
+        <DockPanel DockPanel.Dock="Top" LastChildFill="False" Background="#1B1F24">
+            <TextBlock Text="Demo:" Foreground="#C8CDD4" VerticalAlignment="Center"
+                       Margin="8,0,6,0" DockPanel.Dock="Left" />
+            <ComboBox x:Name="DemoSelector" DockPanel.Dock="Left" Width="280" Margin="0,6"
+                      DisplayMemberPath="Name" SelectionChanged="DemoSelector_OnSelectionChanged" />
+        </DockPanel>
+
+        <glWpf:GLWpfControl x:Name="OpenGL" Render="OpenGL_OnRender" />
+    </DockPanel>
+</Window>
