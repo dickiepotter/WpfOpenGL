@@ -251,3 +251,9 @@ originals taught.
   Ported from six TinyApps demos: `OpenTKCube`, `OpenTKTextureCube`, `OpenTKTextureUtilTextureCube`,
   `OpenTKControlTextureCube`, `OpenTKControlTextureSquare` (OpenTK 3.x + WinForms `GLControl` in a
   `WindowsFormsHost`/custom `OpenTKControl`), and `CSGLTextureDemo` (CsGL + `gluSphere`).
+
+## Licence and disclaimer
+
+This is a personal project by Richard Potter, shared in the hope it's useful. It's free to use under the MIT licence (see [LICENSE](LICENSE)). It's provided as is: I make no promises that it works or suits your purpose, and I take no responsibility for anything that happens from using it. It isn't a product of, or supported by, any company I work for.
+
+The space backdrop images in `src/WpfOpenGL/Assets/` are shared with AvengerAsteroids and are largely courtesy of NASA; they keep their own terms.
